@@ -1,0 +1,14 @@
+langchain
+streamlit
+langchain-core
+langchain-community
+langchain-openai
+langchain-classic
+langchain-text-splitters
+faiss-cpu
+openai
+pypdf
+beautifulsoup4
+lxml
+arxiv
+jq
